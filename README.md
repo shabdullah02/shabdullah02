@@ -70,9 +70,6 @@
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,wordpress&perline=8" alt="Frontend technologies"/>
 </p>
 
-<p align="center">
-  React · Next.js · TypeScript · JavaScript · React Native · Expo · WordPress
-</p>
 
 <h3 align="center">Backend & Programming Languages</h3>
 
@@ -80,20 +77,11 @@
   <img src="https://skillicons.dev/icons?i=py,django,fastapi,nodejs,express,ruby,rails,cpp&perline=8" alt="Backend technologies"/>
 </p>
 
-<p align="center">
-  Python · Django · Django REST Framework · FastAPI · Node.js · Express.js · Ruby on Rails · C++
-</p>
 
 <h3 align="center">Databases & Vector Search</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,firebase,redis&perline=5" alt="Database technologies"/>
-</p>
-
-<p align="center">
-  PostgreSQL · SQLite · SQL Server · MongoDB · Firebase · Redis
-  <br/>
-  ChromaDB · pgvector
 </p>
 
 <h3 align="center">DevOps & Developer Tools</h3>
@@ -102,15 +90,7 @@
   <img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,git,github,linux,vscode,vercel,figma&perline=9" alt="DevOps and developer tools"/>
 </p>
 
-<p align="center">
-  Docker · Jenkins · GitHub Actions · Git · Linux · VS Code · Vercel · Figma
-</p>
-
 <h3 align="center">Testing, Automation & AI</h3>
-
-<p align="center">
-  Pytest · Playwright · BeautifulSoup · Google Gemini API · Google ML Kit
-</p>
 
 ---
 
